@@ -1,6 +1,6 @@
 import keyboard
 import time
-import pyautogui 
+import pyautogui as py
 
 def espera():
     time.sleep(0.5)
@@ -8,16 +8,31 @@ def espera():
 
 def tarefa():
     espera()
-    pyautogui.press('win')
+    py.press('win')
     espera()
-    pyautogui.write("Explorador de Arquivos")
+    py.write("GitBash")
     espera()
-    pyautogui.press('enter')
+    py.press('enter')
     time.sleep(2)
-    pyautogui.hotkey('ctrl', 'l')
+    py.write("cd '/c/Users/Gabriel/Python - RPA'")
     espera()
-    pyautogui.write("C:\\Users\\Gabriel\\Python - RPA")
+    py.press('enter')
     espera()
+    py.write("git add .")
+    espera()
+    py.press('enter')
+    espera()
+    py.write("git commit -m 'Automação de commit'")
+    espera()
+    py.press('enter')
+    espera()
+    py.write("git push origin main")
+    espera()
+    py.press('enter')
+    espera()
+    py.write("exit")
+    espera()
+    py.press('enter')
 
 
 keyboard.add_hotkey('f8', tarefa)
